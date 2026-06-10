@@ -8,6 +8,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url))
 
 function resolvePetDir(): string {
   const candidates = [
+    join(home, ".config", "nexus-pet", "pets"),
     join(home, ".config", "deveco", "pets"),
     join(home, ".config", "opencode", "pets"),
   ]

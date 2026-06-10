@@ -18,25 +18,26 @@ This document outlines rules and constraints for AI agents working on this codeb
 ### Duplicate Pet Discovery Logic
 - **DO NOT** add new pet search paths without updating `src/constants.ts`
 - **DO NOT** change the search priority order:
-  1. `~/.config/deveco/pets/`
-  2. `~/.config/opencode/pets/`
-  3. `~/.petdex/pets/`
-  4. Bundled `dist/pets/`
+  1. `~/.config/nexus-pet/pets/`
+  2. `~/.config/deveco/pets/`
+  3. `~/.config/opencode/pets/`
+  4. `~/.petdex/pets/`
+  5. Bundled `dist/pets/`
 
 ### Vendor-Specific Branding
-- **DO NOT** rename the plugin from `open-tui-pet` to vendor-specific names
+- **DO NOT** rename the plugin from `nexus-pet` to vendor-specific names
 - **DO NOT** add vendor-specific config paths without keeping the generic ones
 - Keep the plugin vendor-neutral
 
 ### Electron Binary Handling
 - **DO NOT** bundle Electron binary in the npm package (too large)
 - **DO NOT** download Electron from sources other than GitHub Releases or user-configured mirrors
-- **DO NOT** modify the postinstall script in `scripts/install.js` without testing on both npm and bun
+- **DO NOT** modify build scripts (`scripts/build.sh`, `scripts/publish.sh`) without testing on both npm and bun
 
 ### Config File Handling
 - **DO NOT** assume `.json` config exists — always check `.jsonc` first
 - **DO NOT** write to config files without preserving existing content
-- **DO NOT** create config files in locations other than `~/.config/opencode/` or `~/.config/deveco/`
+- **DO NOT** create config files in locations other than `~/.config/nexus-pet/`, `~/.config/opencode/`, or `~/.config/deveco/`
 
 ### IPC Protocol
 - **DO NOT** change IPC message types (`pet-event`, `permission-reply`) without updating both sides

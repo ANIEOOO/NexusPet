@@ -46,7 +46,7 @@ export function rebuildMenus(
     { label: "Quit", click: () => app.quit() },
   ])
   tray.setContextMenu(contextMenu)
-  tray.setToolTip(`DevEco Pet - ${allPets.find(p => p.slug === selectedSlug)?.name ?? "No pet"}`)
+  tray.setToolTip(`NexusPet - ${allPets.find(p => p.slug === selectedSlug)?.name ?? "No pet"}`)
 }
 
 export function createTray(

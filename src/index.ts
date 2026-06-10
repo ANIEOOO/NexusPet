@@ -146,4 +146,4 @@ const server: Plugin = async (input: PluginInput) => {
   }
 }
 
-export default { id: "open-tui-pet", server }
+export default { id: "nexus-pet", server }

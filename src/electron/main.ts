@@ -88,7 +88,7 @@ function switchPet(slug: string) {
 app.whenReady().then(() => {
   log("[electron] App ready")
   if (process.platform === "darwin") app.dock?.hide()
-  if (process.platform === "win32") app.setAppUserModelId("deveco.pet.hidden")
+  if (process.platform === "win32") app.setAppUserModelId("nexus-pet.hidden")
   const mainWindow = createWindow(RENDERER_PATH, () => {
     const template: MenuItemConstructorOptions[] = [
       buildPetSubmenu(ALL_PETS, selectedSlug, switchPet),

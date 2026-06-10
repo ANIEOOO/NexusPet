@@ -31,7 +31,7 @@ export interface PetEnv {
   PET_CONFIG_FILE: string
 }
 
-/** DevEco session event forwarded to electron */
+/** NexusPet session event forwarded to electron */
 export interface PetEvent {
   type: string
   properties?: Record<string, unknown>

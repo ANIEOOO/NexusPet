@@ -1,8 +1,8 @@
-# open-tui-pet
+# NexusPet
 
 **[中文文档](README.zh-CN.md)**
 
-Desktop pet plugin for OpenCode / DevEco CLI. An animated companion that sits on your screen and reacts to your coding activity in real-time.
+NexusPet — AI-powered desktop companion that reacts to your coding activity.
 
 ## Features
 
@@ -19,7 +19,7 @@ Desktop pet plugin for OpenCode / DevEco CLI. An animated companion that sits on
 ### 1. Install
 
 ```bash
-npm install open-tui-pet
+npm install @agentgear/nexus-pet
 ```
 
 ### 2. Configure
@@ -28,7 +28,7 @@ Add to your project's config file (`.opencode/opencode.jsonc`):
 
 ```jsonc
 {
-  "plugin": ["../node_modules/open-tui-pet/dist/index.js"]
+  "plugin": ["../node_modules/@agentgear/nexus-pet/dist/index.js"]
 }
 ```
 
@@ -49,14 +49,14 @@ The pet window appears at the bottom-right corner of your screen.
 Install the package first to ensure Electron and all dependencies are available locally:
 
 ```bash
-npm install open-tui-pet
+npm install @agentgear/nexus-pet
 ```
 
 Then configure with a file path to avoid duplicate downloads:
 
 ```jsonc
 {
-  "plugin": ["../node_modules/open-tui-pet/dist/index.js"]
+  "plugin": ["../node_modules/@agentgear/nexus-pet/dist/index.js"]
 }
 ```
 
@@ -72,7 +72,7 @@ If you don't want to run `npm install`, OpenCode can download the plugin automat
 
 ```jsonc
 {
-  "plugin": ["open-tui-pet"]
+  "plugin": ["@agentgear/nexus-pet"]
 }
 ```
 
@@ -85,14 +85,14 @@ Use a file path relative to the config file, or an absolute path:
 ```jsonc
 {
   // Relative to .opencode/opencode.jsonc
-  "plugin": ["../node_modules/open-tui-pet/dist/index.js"]
+  "plugin": ["../node_modules/@agentgear/nexus-pet/dist/index.js"]
 }
 ```
 
 ```jsonc
 {
   // Absolute path
-  "plugin": ["/path/to/open-tui-pet/dist/index.js"]
+  "plugin": ["/path/to/nexus-pet/dist/index.js"]
 }
 ```
 
@@ -115,7 +115,7 @@ export ELECTRON_MIRROR="https://npmmirror.com/mirrors/electron/"
 Then install:
 
 ```bash
-npm install open-tui-pet
+npm install @agentgear/nexus-pet
 ```
 
 > The plugin also auto-detects your npm registry. If you're using a Chinese mirror registry (e.g. `registry.npmmirror.com`), the Electron mirror will be set automatically during fallback downloads.
@@ -124,7 +124,7 @@ npm install open-tui-pet
 
 ```bash
 git clone <repo>
-cd open-tui-pet
+cd nexus-pet
 bun install
 npm run build
 ```
@@ -153,7 +153,7 @@ npx petdex install shoggoth
 npx petdex install luffy
 ```
 
-Pets are installed to `~/.codex/pets/` by default. open-tui-pet also scans `~/.petdex/pets/` automatically.
+Pets are installed to `~/.codex/pets/` by default. NexusPet also scans `~/.petdex/pets/` automatically.
 
 Other sources:
 - **[petdex.crafter.run](https://petdex.crafter.run)** — web gallery, preview animations, download ZIP
@@ -166,10 +166,11 @@ Place pet files in one of these directories (first match wins):
 
 | Priority | Path |
 |----------|------|
-| 1 (highest) | `~/.config/deveco/pets/<pet-name>/` |
-| 2 | `~/.config/opencode/pets/<pet-name>/` |
-| 3 | `~/.petdex/pets/<pet-name>/` |
-| 4 (bundled) | ships with plugin |
+| 1 (highest) | `~/.config/nexus-pet/pets/<pet-name>/` |
+| 2 | `~/.config/deveco/pets/<pet-name>/` |
+| 3 | `~/.config/opencode/pets/<pet-name>/` |
+| 4 | `~/.petdex/pets/<pet-name>/` |
+| 5 (bundled) | ships with plugin |
 
 Each pet directory needs:
 

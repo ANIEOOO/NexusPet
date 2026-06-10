@@ -1,8 +1,8 @@
-# open-tui-pet
+# NexusPet
 
 **[English](README.md)**
 
-OpenCode / DevEco CLI 桌面宠物插件。一个动画伴侣，坐在屏幕上实时响应你的编码活动。
+NexusPet — AI 驱动的桌面伴侣，实时响应你的编码活动。
 
 ## 特性
 
@@ -19,7 +19,7 @@ OpenCode / DevEco CLI 桌面宠物插件。一个动画伴侣，坐在屏幕上�
 ### 1. 安装
 
 ```bash
-npm install open-tui-pet
+npm install @agentgear/nexus-pet
 ```
 
 ### 2. 配置
@@ -28,7 +28,7 @@ npm install open-tui-pet
 
 ```jsonc
 {
-  "plugin": ["../node_modules/open-tui-pet/dist/index.js"]
+  "plugin": ["../node_modules/@agentgear/nexus-pet/dist/index.js"]
 }
 ```
 
@@ -49,14 +49,14 @@ opencode   # 或 deveco
 先安装包，确保 Electron 和所有依赖在本地可用：
 
 ```bash
-npm install open-tui-pet
+npm install @agentgear/nexus-pet
 ```
 
 然后使用文件路径配置，避免重复下载：
 
 ```jsonc
 {
-  "plugin": ["../node_modules/open-tui-pet/dist/index.js"]
+  "plugin": ["../node_modules/@agentgear/nexus-pet/dist/index.js"]
 }
 ```
 
@@ -72,7 +72,7 @@ npm install open-tui-pet
 
 ```jsonc
 {
-  "plugin": ["open-tui-pet"]
+  "plugin": ["@agentgear/nexus-pet"]
 }
 ```
 
@@ -85,14 +85,14 @@ OpenCode 会下载并缓存插件到 `~/.cache/opencode/packages/`。注意首�
 ```jsonc
 {
   // 相对于 .opencode/opencode.jsonc
-  "plugin": ["../node_modules/open-tui-pet/dist/index.js"]
+  "plugin": ["../node_modules/@agentgear/nexus-pet/dist/index.js"]
 }
 ```
 
 ```jsonc
 {
   // 绝对路径
-  "plugin": ["/path/to/open-tui-pet/dist/index.js"]
+  "plugin": ["/path/to/nexus-pet/dist/index.js"]
 }
 ```
 
@@ -115,7 +115,7 @@ export ELECTRON_MIRROR="https://npmmirror.com/mirrors/electron/"
 然后安装：
 
 ```bash
-npm install open-tui-pet
+npm install @agentgear/nexus-pet
 ```
 
 > 插件会自动检测你的 npm registry。如果你使用了国内镜像源（如 `registry.npmmirror.com`），fallback 下载时会自动设置 Electron 镜像。
@@ -124,7 +124,7 @@ npm install open-tui-pet
 
 ```bash
 git clone <repo>
-cd open-tui-pet
+cd nexus-pet
 bun install
 npm run build
 ```
@@ -153,7 +153,7 @@ npx petdex install shoggoth
 npx petdex install luffy
 ```
 
-宠物默认安装到 `~/.codex/pets/`。open-tui-pet 也会自动扫描 `~/.petdex/pets/`。
+宠物默认安装到 `~/.codex/pets/`。NexusPet 也会自动扫描 `~/.petdex/pets/`。
 
 其他来源：
 - **[petdex.crafter.run](https://petdex.crafter.run)** — 网页画廊，预览动画，下载 ZIP
@@ -166,10 +166,11 @@ npx petdex install luffy
 
 | 优先级 | 路径 |
 |--------|------|
-| 1（最高） | `~/.config/deveco/pets/<宠物名>/` |
-| 2 | `~/.config/opencode/pets/<宠物名>/` |
-| 3 | `~/.petdex/pets/<宠物名>/` |
-| 4（内置） | 随插件分发 |
+| 1（最高） | `~/.config/nexus-pet/pets/<宠物名>/` |
+| 2 | `~/.config/deveco/pets/<宠物名>/` |
+| 3 | `~/.config/opencode/pets/<宠物名>/` |
+| 4 | `~/.petdex/pets/<宠物名>/` |
+| 5（内置） | 随插件分发 |
 
 每个宠物目录需要包含：
 
